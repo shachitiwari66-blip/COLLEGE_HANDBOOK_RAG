@@ -18,7 +18,7 @@ def route_through_array(array, start, end, fully_connected=True, geometric=True)
     fully_connected : bool (optional)
         If True, diagonal moves are permitted, if False, only axial moves.
     geometric : bool (optional)
-        If True, the MCP_Geometric class is used to calculate costs, if False,
+        If it is True, the MCP_Geometric class is used to calculate costs, if False,
         the MCP base class is used. See the class documentation for
         an explanation of the differences between MCP and MCP_Geometric.
 
